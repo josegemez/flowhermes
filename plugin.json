@@ -1,0 +1,12 @@
+{
+    "ID": "8518de17-e5c1-46c2-ad32-59591073c698",
+    "ActionKeyword": "hermes",
+    "Name": "Hermes Agent",
+    "Description": "Consulta tu agente Hermes desde Flow Launcher",
+    "Author": "josegemez",
+    "Version": "1.0.0",
+    "Language": "python",
+    "Website": "https://github.com/josegemez/flowhermes",
+    "IcoPath": "Images/app.png",
+    "ExecuteFileName": "main.py"
+}

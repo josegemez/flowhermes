@@ -1,0 +1,10 @@
+{
+    "api_base": "http://127.0.0.1:8642",
+    "api_key": "YOUR_API_SERVER_KEY",
+    "model": "hermes-agent",
+    "webui_url": "http://127.0.0.1:8787",
+    "dashboard_url": "http://127.0.0.1:9119",
+    "max_tokens": 1024,
+    "system_prompt": "You are a helpful assistant. Be concise.",
+    "timeout": 60
+}
